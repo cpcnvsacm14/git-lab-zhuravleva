@@ -32,4 +32,7 @@ Git и GitHub:
 
 ## Пройденные курсы
 
-Раздел будет дополнен после получения сертификатов.
+## Пройденные курсы
+
+- [Системы контроля версий (GIT)](.certificates/spepik-course1.png)
+- [Основы Git и GitHub](./certificates/stepik-certificate-252829-77d8c5e.pdf)
